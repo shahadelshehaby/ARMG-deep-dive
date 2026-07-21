@@ -1,8 +1,8 @@
 # ARMG Gantry (X-Axis) — Engineering Reference
 
-**Scope:** ABB-automated Rail-Mounted Gantry (ARMG) cranes, DP World Jebel Ali (Terminals 2/3/4)  
-**Axis covered:** Gantry / long-travel (X-axis) only — trolley (Y) and hoist (Z) are out of scope for this document  
-**Status:** Living document — built from a DP World Forsa internship presentation/report plus supplementary engineering research. Sections will be extended as more source material becomes available.  
+**Scope:** ABB-automated Rail-Mounted Gantry (ARMG) cranes, DP World Jebel Ali (Terminals 2/3/4)
+**Axis covered:** Gantry / long-travel (X-axis) only — trolley (Y) and hoist (Z) are out of scope for this document
+**Status:** Living document — built from a DP World Forsa internship presentation/report plus supplementary engineering research. Sections will be extended as more source material becomes available.
 **Confidence key:** Every value below is tagged:
 - 🟢 **Confirmed** — stated in a named source for this crane class/vendor
 - 🟡 **Representative** — from a named comparable ABB-automated crane installation, used to bound expectations
